@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/"
+  to = "/bubble-learn-tryit.html"
+  status = 200
